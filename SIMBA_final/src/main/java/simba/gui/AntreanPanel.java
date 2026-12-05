@@ -34,7 +34,7 @@ public class AntreanPanel extends JPanel {
         muatTabel();
     }
 
-    private void buatJudul() {
+    private void buatJudul() { //bikin judul
         JLabel judul = new JLabel("Antrean Pengajuan Bantuan");
         judul.setFont(new Font("SansSerif", Font.BOLD, 22));
         JLabel deskripsi = new JLabel("Pengajuan diproses berdasarkan urutan masuk (FIFO).");
